@@ -1,0 +1,4 @@
+location_id,sensor_id,name,latitude,longitude,provider,owner,is_reference_monitor,first_measurement_utc,last_measurement_utc,hourly_rows_2023_2025,licenses,explore_url,file
+8876,25903,Almaty,43.252855,76.93118,AirNow,Unknown Governmental Organization,True,2020-04-09T17:00:00Z,2025-11-14T11:00:00Z,23235,"US Public Domain (Unknown Governmental Organization, None)",https://explore.openaq.org/locations/8876,openaq_pm25_hourly_loc8876_sensor25903.csv
+2812649,8967457,Shamiyeva St.,43.28323,76.92753,Clarity,Clarity,False,2024-04-24T16:00:00Z,2025-12-01T10:22:15Z,10786,"CC0 1.0 (Clarity, None)",https://explore.openaq.org/locations/2812649,openaq_pm25_hourly_loc2812649_sensor8967457.csv
+2812565,8967305,Kokzhiyek-63,43.35813,76.9229,Clarity,Clarity,False,2024-04-24T16:00:00Z,2025-11-30T09:26:27Z,10786,"CC0 1.0 (Clarity, None)",https://explore.openaq.org/locations/2812565,openaq_pm25_hourly_loc2812565_sensor8967305.csv
