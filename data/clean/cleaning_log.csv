@@ -1,0 +1,13 @@
+step,dataset,problem,action,rows_before,rows_after,rows_affected
+1,PM2.5,Hour exists but PM2.5 value is empty,Dropped the row,44807,41946,2861
+2,PM2.5,Reading flagged as unreliable by OpenAQ,Dropped the row,41946,41850,96
+3,PM2.5,"Value above 500 µg/m³ (sensor fault, mostly in summer)",Dropped the row,41850,41747,103
+4,PM2.5,Sensor stuck at exactly 0 for 3+ hours in a row,Dropped those hours,41747,40888,859
+5,PM2.5,Same station + same hour twice,Kept one row,40888,40888,0
+6,PM2.5,Raw local times mix +06:00 and +05:00 (time-zone change 1 Mar 2024),"Joined on UTC, converted to Asia/Almaty clock time",40888,40888,0
+7,PM2.5,Low-cost sensors give only 1-4 readings per hour,"Kept, saved readings_in_hour + station_type so analysis can filter",40888,40888,0
+8,Weather,3 metadata lines above the table header,Skipped them with skiprows=3,26304,26304,0
+9,Weather,Column names with units and symbols,Renamed to simple names,26304,26304,0
+10,Weather,Duplicate or missing hours,Checked: none found,26304,26304,0
+11,Merged,Two sources with different time ranges,Left join on UTC hour; row count unchanged,40888,40888,0
+12,Daily,Days with too few hourly readings,Kept only days with >= 18 of 24 hours,1968,1589,379
